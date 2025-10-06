@@ -1,0 +1,11 @@
+big updates:
+- play as guest
+- increase acceptable elo window for a player if they have been waiting for a while
+
+small updates:
+- check email while registering
+- show user and opponent details while playing
+- show elo update
+- cancel when looking for a game
+- different queues for different levels of people
+- elo calculations
